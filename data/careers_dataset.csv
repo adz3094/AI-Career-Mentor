@@ -1,0 +1,45 @@
+career_id,title,category,required_skills,description,avg_experience_years,avg_salary_usd
+1,Backend Developer,Software Engineering,"python, java, sql, rest api, docker, microservices, git, system design","Builds and maintains server-side logic, databases, and APIs that power applications.",2,95000
+2,Frontend Developer,Software Engineering,"javascript, react, html, css, typescript, redux, webpack, git","Implements user-facing interfaces and ensures responsive, accessible web experiences.",2,90000
+3,Full Stack Developer,Software Engineering,"javascript, python, react, node.js, sql, rest api, docker, git",Works across frontend and backend to deliver complete web applications.,3,100000
+4,Data Scientist,Data Science,"python, pandas, numpy, scikit-learn, statistics, machine learning, sql, data visualization",Analyzes data and builds predictive models to drive business decisions.,3,115000
+5,Machine Learning Engineer,AI/ML,"python, tensorflow, pytorch, machine learning, mlops, docker, kubernetes, sql","Designs, trains, and deploys machine learning models into production systems.",3,125000
+6,NLP Engineer,AI/ML,"python, nlp, spacy, transformers, pytorch, machine learning, text mining","Builds systems that understand and generate human language, such as chatbots and parsers.",3,120000
+7,Computer Vision Engineer,AI/ML,"python, opencv, pytorch, deep learning, image processing, cnn, tensorflow",Develops models that interpret and process visual data from images and video.,3,122000
+8,AI Research Scientist,AI/ML,"python, deep learning, research, pytorch, mathematics, statistics, publications",Conducts original research to advance the state of the art in machine learning.,5,150000
+9,Data Engineer,Data Engineering,"python, sql, spark, airflow, etl, data warehousing, aws, kafka",Builds pipelines and infrastructure that move and transform data reliably at scale.,3,110000
+10,Data Analyst,Data Science,"sql, excel, python, data visualization, tableau, power bi, statistics",Turns raw data into actionable insights through reporting and visualization.,1,75000
+11,Business Intelligence Analyst,Data Science,"sql, power bi, tableau, data modeling, etl, business analysis, excel",Designs dashboards and reports that help leadership track business performance.,2,85000
+12,Database Administrator,Database,"sql, postgresql, mysql, database design, backup recovery, performance tuning, linux","Manages, secures, and optimizes database systems for performance and reliability.",3,95000
+13,DevOps Engineer,DevOps,"docker, kubernetes, ci/cd, aws, terraform, linux, python, jenkins","Automates infrastructure and deployment pipelines to enable fast, reliable releases.",3,115000
+14,Site Reliability Engineer,DevOps,"kubernetes, monitoring, incident response, python, linux, aws, terraform","Ensures production systems stay reliable, scalable, and performant.",4,130000
+15,Cloud Engineer,Cloud,"aws, azure, gcp, terraform, networking, linux, docker, kubernetes",Designs and manages cloud infrastructure for scalability and cost efficiency.,3,120000
+16,Cloud Solutions Architect,Cloud,"aws, azure, system design, networking, security, cost optimization, terraform",Designs end-to-end cloud architectures aligned with business and technical requirements.,6,145000
+17,Cybersecurity Analyst,Cybersecurity,"network security, siem, incident response, python, linux, risk assessment, firewalls",Monitors and defends systems against security threats and vulnerabilities.,2,95000
+18,Penetration Tester,Cybersecurity,"ethical hacking, kali linux, network security, python, vulnerability assessment, owasp",Simulates attacks to identify and report security weaknesses before attackers do.,3,110000
+19,Security Engineer,Cybersecurity,"cloud security, iam, encryption, python, network security, compliance, devsecops",Builds and enforces security controls across infrastructure and applications.,4,125000
+20,QA Automation Engineer,QA/Testing,"selenium, python, java, test automation, ci/cd, api testing, git",Designs and maintains automated test suites that ensure software quality.,2,85000
+21,Manual QA Tester,QA/Testing,"test case design, bug tracking, regression testing, sql, communication, jira",Executes test plans to identify defects before product release.,1,65000
+22,Mobile Developer (Android),Mobile Development,"kotlin, java, android sdk, rest api, git, sqlite, ui design",Builds native Android applications with smooth performance and clean UX.,2,92000
+23,Mobile Developer (iOS),Mobile Development,"swift, ios sdk, xcode, rest api, git, core data, ui design",Builds native iOS applications following Apple design and performance guidelines.,2,95000
+24,Cross-Platform Mobile Developer,Mobile Development,"flutter, dart, react native, javascript, rest api, git, ui design",Builds mobile apps for multiple platforms from a single codebase.,2,90000
+25,Game Developer,Game Development,"c#, unity, c++, unreal engine, game physics, 3d math, git","Designs and implements gameplay mechanics, physics, and rendering systems.",2,85000
+26,Blockchain Developer,Blockchain,"solidity, ethereum, smart contracts, web3.js, cryptography, javascript, git",Builds decentralized applications and smart contracts on blockchain platforms.,2,110000
+27,Embedded Systems Engineer,Hardware/Embedded,"c, c++, embedded systems, rtos, microcontrollers, debugging, hardware",Develops firmware and software for hardware-constrained embedded devices.,3,100000
+28,Network Engineer,Networking,"networking, cisco, routing, switching, firewalls, tcp/ip, troubleshooting","Designs, implements, and maintains an organization's network infrastructure.",3,90000
+29,IT Support Specialist,IT Support,"troubleshooting, windows, networking, customer service, active directory, ticketing systems",Resolves technical issues and supports end users with hardware and software problems.,1,55000
+30,Systems Administrator,IT Support,"linux, windows server, scripting, networking, active directory, virtualization, troubleshooting","Maintains servers, networks, and IT infrastructure for organizational reliability.",3,85000
+31,Product Manager,Product Management,"product strategy, roadmapping, stakeholder management, agile, data analysis, communication","Defines product vision and roadmap, balancing user needs with business goals.",4,120000
+32,Technical Product Manager,Product Management,"product strategy, sql, apis, agile, system design, stakeholder management, roadmapping",Bridges engineering and business to deliver technically complex products.,5,130000
+33,Project Manager,Project Management,"agile, scrum, project planning, risk management, stakeholder management, communication, jira","Plans and coordinates projects to ensure on-time, on-budget delivery.",4,95000
+34,Scrum Master,Project Management,"scrum, agile, facilitation, stakeholder management, communication, jira, coaching",Facilitates agile processes and removes blockers for development teams.,3,90000
+35,Business Analyst,Business Analysis,"requirements gathering, sql, business analysis, stakeholder management, documentation, excel",Translates business needs into clear technical and functional requirements.,2,80000
+36,UX Designer,UX/UI Design,"user research, wireframing, figma, prototyping, usability testing, information architecture","Researches user needs and designs intuitive, user-centered product experiences.",2,90000
+37,UI Designer,UX/UI Design,"figma, adobe xd, visual design, design systems, typography, prototyping","Crafts visual interfaces with strong attention to layout, color, and typography.",2,85000
+38,Product Designer,UX/UI Design,"user research, figma, prototyping, ui design, design systems, interaction design",Owns end-to-end design from research through high-fidelity UI for a product.,3,100000
+39,Digital Marketing Specialist,Marketing,"seo, google analytics, content marketing, social media, email marketing, ppc",Plans and executes campaigns to grow brand reach and online engagement.,2,65000
+40,SEO Specialist,Marketing,"seo, keyword research, google analytics, content strategy, link building, html",Optimizes websites and content to improve organic search visibility.,2,62000
+41,Technical Writer,Technical Writing,"technical writing, documentation, markdown, api documentation, communication, git","Creates clear documentation, guides, and API references for technical products.",2,75000
+42,Data Privacy Analyst,Compliance,"data privacy, gdpr, compliance, risk assessment, policy writing, communication",Ensures organizational data practices comply with privacy laws and regulations.,3,90000
+43,AI Product Manager,Product Management,"machine learning, product strategy, data analysis, stakeholder management, agile, sql",Guides the development of AI-driven products from concept to launch.,4,135000
+44,Platform Engineer,DevOps,"kubernetes, docker, terraform, aws, ci/cd, python, internal tooling",Builds internal developer platforms that streamline how teams ship software.,4,125000
