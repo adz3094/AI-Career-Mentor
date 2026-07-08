@@ -1,7 +1,7 @@
 from pathlib import Path
 from pydantic_settings import BaseSettings
 
-BASE_DIR = Path(__file__).resolve().parents[3]  # project root
+BASE_DIR = Path(__file__).resolve().parents[2]  # backend/ root
 
 
 class Settings(BaseSettings):

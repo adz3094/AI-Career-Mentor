@@ -1,4 +1,4 @@
-"""One-off script to materialize data/careers_dataset.csv. Not part of the runtime app."""
+"""One-off script to materialize backend/data/careers_dataset.csv. Not part of the runtime app."""
 import pandas as pd
 from pathlib import Path
 
@@ -184,6 +184,6 @@ CAREERS = [
 df = pd.DataFrame(CAREERS).reset_index(drop=True)
 df.insert(0, "career_id", df.index + 1)
 
-out_path = Path(__file__).resolve().parent.parent / "data" / "careers_dataset.csv"
+out_path = Path(__file__).resolve().parent.parent / "backend" / "data" / "careers_dataset.csv"
 df.to_csv(out_path, index=False)
 print(f"Wrote {len(df)} rows to {out_path}")

@@ -42,4 +42,31 @@ backend isn't running on `http://localhost:8000`.
 
 ## Tech stack
 React + Vite + Tailwind CSS (UI) · FastAPI (API) · scikit-learn (TF-IDF/cosine similarity) ·
-PyPDF2 + spaCy (resume parsing) · Gemini API (LLM explanations) · Render (deployment)
+PyPDF2 + spaCy (resume parsing) · Gemini API (LLM explanations) · Vercel (deployment)
+
+## Deploy on Vercel
+
+Deploy as **two separate Vercel projects** from the same GitHub repo (frontend and backend
+don't share a build) — both free on the Hobby plan.
+
+**Backend**
+1. New Project → import the repo → set **Root Directory** to `backend`
+2. Vercel auto-detects the FastAPI app at `app/main.py` and installs `requirements.txt` —
+   no other config needed
+3. Add env var `GEMINI_API_KEY` in the project's Settings → Environment Variables
+4. Deploy, then copy the resulting URL (e.g. `https://career-mentor-backend.vercel.app`)
+
+**Frontend**
+1. New Project → import the same repo → set **Root Directory** to `frontend`
+2. Vercel auto-detects Vite (build: `npm run build`, output: `dist`)
+3. Add env var `VITE_API_BASE_URL` = `<backend-url>/api/v1` (from the step above)
+4. Deploy
+
+Notes:
+- The dataset lives at `backend/data/careers_dataset.csv` (not a top-level `data/` folder)
+  specifically so the backend project is self-contained under its Root Directory.
+- Resume upload is capped at 4MB (`MAX_RESUME_SIZE_MB` in `backend/app/api/routes.py`) to
+  stay under Vercel's hard 4.5MB serverless request-body limit.
+- First request after idle may be slower (cold start importing pandas/scikit-learn/spaCy) —
+  expected serverless behavior, not a bug.
+- `render.yaml` is still in the repo as an alternative if you ever deploy to Render instead.

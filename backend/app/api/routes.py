@@ -21,7 +21,7 @@ from app.services.skill_gap import skill_gap_analyzer
 router = APIRouter()
 
 ALLOWED_RESUME_CONTENT_TYPES = {"application/pdf"}
-MAX_RESUME_SIZE_MB = 5
+MAX_RESUME_SIZE_MB = 4  # stays under Vercel's 4.5MB serverless request-body cap
 
 
 @router.post("/recommend", response_model=RecommendationResponse)

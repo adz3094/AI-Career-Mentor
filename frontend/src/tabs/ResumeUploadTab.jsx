@@ -72,7 +72,7 @@ export default function ResumeUploadTab({ onRecommendations }) {
     <div className="space-y-6">
       <div className="glass-card rounded-2xl p-5">
         <label className="mb-2 block text-sm font-medium text-white/70">
-          Upload your resume (PDF only, max 5MB)
+          Upload your resume (PDF only, max 4MB)
         </label>
 
         <div
