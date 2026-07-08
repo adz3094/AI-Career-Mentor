@@ -11,7 +11,7 @@ services:
 
   - type: web
     name: career-mentor-frontend
-    env: static
+    runtime: static
     rootDir: frontend
     buildCommand: "npm install && npm run build"
     staticPublishPath: ./dist
